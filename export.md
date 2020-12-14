@@ -13,8 +13,11 @@ Variables exportation module
 
 ### utils/export.\_exportVariable(scope, name, variable, [options])
 **Kind**: static method of [<code>utils/export</code>](#module_utils/export)
+
 **Summary**: Exports variable to one of postman varaible scopes
+
 **Access**: package
+
 **See**: [Postman variable scopes](https://learning.postman.com/docs/sending-requests/variables/#variable-scopes)
 
 | Param | Type | Default | Description |
@@ -29,7 +32,9 @@ Variables exportation module
 
 ### utils/export.\_exportObject(scope, obj, [options])
 **Kind**: static method of [<code>utils/export</code>](#module_utils/export)
+
 **Summary**: Exports object to Postman scope without iteration over its netsted members. Nested objects are exported as .toString()
+
 **Access**: package
 
 | Param | Type | Default | Description |
@@ -44,7 +49,9 @@ Variables exportation module
 Nulls are handled as non-object, see [typeof null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof)
 
 **Kind**: static method of [<code>utils/export</code>](#module_utils/export)
+
 **Summary**: Exports object with nested objects to scope
+
 **Access**: package
 
 | Param | Type | Default | Description |
